@@ -75,7 +75,7 @@ While the specific tools depend on your requirements, here are the most common o
    - *Example Use Case:* Personalized e-commerce websites or real-time dashboards.  
 2. **Client-Side Rendering (CSR):** [React](https://reactjs.org/), [Web Components](https://www.webcomponents.org/introduction) or [Vue.js](https://vuejs.org/) .  
    - *Example Use Case:* Web apps requiring high interactivity, like social media platforms.  
-3. **Hybrid Rendering:** mostly use SSR and sprinkle in CSR as required (**preferred**), [htmx](https://htmx.org/), [Cloudflare Pages and Workers](https://pages.cloudflare.com/) or via a hybrid like [Next.js](https://nextjs.org/).  
+3. **Hybrid Rendering:** mostly use SSR and sprinkle in CSR or [htmx](https://htmx.org/) as required (**preferred**), [Cloudflare Pages and Workers](https://pages.cloudflare.com/) or via a hybrid like [Next.js](https://nextjs.org/).  
    - *Example Use Case:* Platforms with mixed needs for static, dynamic, and personalized content.  
 
 ---
