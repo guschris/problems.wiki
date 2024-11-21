@@ -63,7 +63,7 @@ Dynamic content involves personalized or user-interactive elements, such as reco
 While the specific tools depend on your requirements, here are the most common options for addressing the challenges outlined above:
 
 ### For Static Content  
-1. **Static Site Generators (SSGs):** [Hugo](https://gohugo.io/), [Eleventy](https://www.11ty.dev/), or [Jekyll](https://jekyllrb.com/), see [speed comparison](https://www.zachleat.com/web/build-benchmark/#benchmark-results).  
+1. **Static Site Generators (SSGs):** [Hugo](https://gohugo.io/), [Eleventy](https://www.11ty.dev/), or [Jekyll](https://jekyllrb.com/) (see [speed comparison](https://www.zachleat.com/web/build-benchmark/#benchmark-results)).
    - *Example Use Case:* Content-heavy sites like blogs or documentation.  
 2. **Content Delivery Networks (CDNs):** [Cloudflare](https://www.cloudflare.com/), [AWS CloudFront](https://aws.amazon.com/cloudfront/), [Google Cloud CDN](https://cloud.google.com/cdn?hl=en).  
    - *Example Use Case:* Sites experiencing global traffic or sudden traffic spikes.  
