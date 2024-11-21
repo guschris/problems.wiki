@@ -1,6 +1,6 @@
 # Welcome to the Problems Wiki!  
 
-Most of the information we encounter—whether online or within companies—centers on *solutions* rather than the *problems they are meant to solve*. This wiki takes a different approach: we start with the problems, then explore appropriate solutions.  
+Most of the information we encounter—whether online or within companies—centers on *solutions* rather than the *[[problems]] they are meant to solve*. This wiki takes a different approach: we start with the [[problems]], then explore appropriate solutions.  
 
 ## Why focus on problems instead of solutions?  
 
