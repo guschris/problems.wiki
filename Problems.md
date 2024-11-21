@@ -3,7 +3,7 @@
 ## Website  
 - Build a consumer-facing website (B2C).  
 - Build a business-facing website (B2B).  
-- Build a business-internal website (e.g., admin tools).  
+- Build a business-internal website (e.g. administration tools).  
 - Deploy website updates without downtime.  
 - [[Handle uneven website traffic]], e.g., during a Black Friday sale.  
 
