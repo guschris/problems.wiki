@@ -30,7 +30,7 @@ Dynamic content involves elements that change based on user behavior or preferen
 - **Server-Side Rendering (SSR):** Frameworks like [Asp.net Core](https://dotnet.microsoft.com/en-us/apps/aspnet), [ExpressJS](https://expressjs.com/), [Ruby on Rails](https://rubyonrails.org/), or [PHP](https://www.php.net/) render content on the server for each request. This ensures users receive personalized or up-to-date content.  
   - **Use case:** E-commerce sites or news platforms requiring up-to-date and user-specific content.  
 
-- **Client-Side Rendering (CSR):** Libraries like [React](https://reactjs.org/) or [Vue.js](https://vuejs.org/) render content in the browser using JavaScript. The server sends a basic HTML shell, and the client populates content dynamically.  
+- **Client-Side Rendering (CSR):** Libraries like [React](https://reactjs.org/), [Web Components](https://www.webcomponents.org/introduction) or [Vue.js](https://vuejs.org/) render content in the browser using JavaScript. The server sends a basic HTML shell, and the client populates content dynamically.  
   - **Use case:** Web apps or highly interactive sites (e.g., social media platforms).  
 
 - **Hybrid Rendering:** Combines SSR and CSR. This can be achieved by mixing one of the static (SSR) and one of dynamic (CSR) approaches, or via a hybrid like [Next.js](https://nextjs.org/) which can render some content at build time and others on demand.  
