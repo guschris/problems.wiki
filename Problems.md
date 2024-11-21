@@ -3,7 +3,7 @@
 ## Building
 - Build a consumer-facing website (B2C).  
 - Build a business-facing website (B2B).  
-- Build a business-internal website (e.g. administration tools).  
+- Build a business-internal website e.g. administration tools.
 
 ## Deploying
 - Resolve "it works on my machine" issues in production.  
