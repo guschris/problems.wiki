@@ -1,17 +1,15 @@
 # Problem Index  
 
-## Website  
+## Building
 - Build a consumer-facing website (B2C).  
 - Build a business-facing website (B2B).  
 - Build a business-internal website (e.g. administration tools).  
-- [[Deploy website updates without downtime]].  
-- [[Handle uneven website traffic]], e.g. during a Black Friday sale.  
 
-## Deployment  
+## Deploying
 - Resolve "it works on my machine" issues in production.  
 - [[Deploy website updates without downtime]].
 - Allow a select group of users to preview website changes without affecting all users.  
 
-## Operating Applications  
+## Operating
 - [[Handle uneven website traffic]], e.g. during a Black Friday sale.
 - Manage and operate hundreds of applications efficiently.  
