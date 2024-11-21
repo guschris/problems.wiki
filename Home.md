@@ -4,5 +4,8 @@ Most of the information we encounter—whether online or within companies—cent
 
 ## Why focus on problems instead of solutions?  
 
-Every solution has a "sweet spot." It is typically designed to address a specific set of problems. However, applying a solution outside of its intended context often leads to *friction*. 
+Every solution has a "sweet spot." It is typically designed to address a specific set of problems. However, applying a solution outside of its intended context often leads to *friction*.  
+
 For instance, you could use Kubernetes to deploy a simple website on a single server. While it might work, it introduces unnecessary overhead in daily management and cognitive complexity. In this case, one must ask: *Is it really the right choice?*  
+
+It is also very common for solutions to be inappropriate because most solutions are designed to be general-purpose. While flexibility can be an advantage, it often means the solution isn't optimized for any specific scenario. As a result, adapting these solutions to your unique problem can lead to inefficiencies or unnecessary complexity.  
