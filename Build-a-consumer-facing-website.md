@@ -17,7 +17,7 @@ Static content refers to assets that don’t change based on user interaction. E
 - **Headless Content Management Systems (CMS):** Platforms like [Contentful](https://www.contentful.com/) or [Strapi](https://strapi.io/) store and serve content via APIs, decoupling content creation from presentation. Static content is delivered dynamically but still remains cacheable.  
   - **Use case:** Websites needing frequent updates with a centralized content workflow.  
 
-- **Content Delivery Networks (CDNs):** Services like [Cloudflare](https://www.cloudflare.com/), [AWS CloudFront](https://aws.amazon.com/cloudfront/), or [Vercel](https://vercel.com/) cache static assets globally. CDNs ensure rapid delivery to users regardless of their location.  
+- **Content Delivery Networks (CDNs):** Services like [Cloudflare](https://www.cloudflare.com/), [AWS CloudFront](https://aws.amazon.com/cloudfront/), or [Cloud CDN](https://cloud.google.com/cdn?hl=en) cache static assets globally. CDNs ensure rapid delivery to users regardless of their location.  
   - **Use case:** Any website that needs fast loading times and reduced server load.  
 
 ---
