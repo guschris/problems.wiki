@@ -52,6 +52,10 @@ Dynamic content involves personalized or user-interactive elements, such as reco
 ### Improving SEO  
 - Use prerendering tools or frameworks that enable **SEO-friendly rendering**, ensuring search engines can index all key content.  
 
+### What about Single Page Applications?
+
+ - SPA are most suited for *very interactive* applications, the sort of applications that do not match the traditional website.  For example Office 365, Google Doc, Google Maps, and Miro are SPAs.
+
 ---
 
 ## 5. Example Technologies  
