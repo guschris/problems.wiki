@@ -27,7 +27,7 @@ Static content refers to assets that don’t change based on user interaction. E
 Dynamic content involves elements that change based on user behavior or preferences, such as personalized recommendations, interactive dashboards, or user-generated content.  
 
 ### Popular Options for Dynamic Content  
-- **Server-Side Rendering (SSR):** Frameworks like [asp.net](https://dotnet.microsoft.com/en-us/apps/aspnet), [ExpressJS](https://expressjs.com/), or [PHP](https://www.php.net/) render content on the server for each request. This ensures users receive personalized or up-to-date content.  
+- **Server-Side Rendering (SSR):** Frameworks like [Asp.net Core](https://dotnet.microsoft.com/en-us/apps/aspnet), [ExpressJS](https://expressjs.com/), [Ruby on Rails](https://rubyonrails.org/), or [PHP](https://www.php.net/) render content on the server for each request. This ensures users receive personalized or up-to-date content.  
   - **Use case:** E-commerce sites or news platforms requiring up-to-date and user-specific content.  
 
 - **Client-Side Rendering (CSR):** Libraries like [React](https://reactjs.org/) or [Vue.js](https://vuejs.org/) render content in the browser using JavaScript. The server sends a basic HTML shell, and the client populates content dynamically.  
