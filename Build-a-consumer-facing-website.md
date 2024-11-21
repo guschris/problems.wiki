@@ -11,14 +11,17 @@ Building a consumer-facing website requires thoughtful decisions about handling 
 Static content refers to assets that don’t change based on user interaction. Examples include homepages, product descriptions, or blog posts. Key considerations include speed, reliability, and ease of deployment.  
 
 ### Popular Options for Static Content  
-- **Static Site Generators (SSGs):** Tools like [Hugo](https://gohugo.io/), or [Jekyll](https://jekyllrb.com/) generate pre-rendered HTML files during build time. These files are then served to users directly, resulting in fast load times.  
-  - **Use case:** Ideal for content-heavy websites (e.g., blogs, portfolios).  
+- **Static Site Generators (SSGs)** generate pre-rendered HTML files during build time. These files are then served to users directly, resulting in fast load times.  
+  - **Use case:** Ideal for content-heavy websites that *rarely change*, e.g. blogs, portfolios.
+  - **Examples:** [Hugo](https://gohugo.io/), [Jekyll](https://jekyllrb.com/) 
 
-- **Headless Content Management Systems (CMS):** Platforms like [Contentful](https://www.contentful.com/) or [Strapi](https://strapi.io/) store and serve content via APIs, decoupling content creation from presentation. Static content is delivered dynamically but still remains cacheable.  
-  - **Use case:** Websites needing frequent updates with a centralized content workflow.  
+- **Headless Content Management Systems (CMS)** store and serve content via APIs, decoupling content creation from presentation. Static content is delivered dynamically but still remains cacheable.
+  - **Use case:** Websites needing frequent updates with a centralized content workflow, i.e. change without developer involvement or effort.  
+  - **Examples:** [Contentful](https://www.contentful.com/), [Strapi](https://strapi.io/), [directus](https://directus.io/)
 
-- **Content Delivery Networks (CDNs):** Services like [Cloudflare](https://www.cloudflare.com/), [AWS CloudFront](https://aws.amazon.com/cloudfront/), or [Cloud CDN](https://cloud.google.com/cdn?hl=en) cache static assets globally. CDNs ensure rapid delivery to users regardless of their location.  
-  - **Use case:** Any website that needs fast loading times and reduced server load.  
+- **Content Delivery Networks (CDNs)** cache static assets globally and users automatically connect to the nearest node. CDNs ensure rapid delivery to users regardless of their location.  
+  - **Use case:** Any website that needs fast loading times and reduced server load.
+  - **Examples:** [Cloudflare](https://www.cloudflare.com/), [AWS CloudFront](https://aws.amazon.com/cloudfront/), [Cloud CDN](https://cloud.google.com/cdn?hl=en) 
 
 ---
 
