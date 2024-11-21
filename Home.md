@@ -1,0 +1,8 @@
+# Welcome to the Problems Wiki!  
+
+Most of the information we encounter—whether online or within companies—centers on *solutions* rather than the *problems they are meant to solve*. This wiki takes a different approach: we start with the problems, then explore appropriate solutions.  
+
+## Why focus on problems instead of solutions?  
+
+Every solution has a "sweet spot." It is typically designed to address a specific set of problems. However, applying a solution outside of its intended context often leads to *friction*. 
+For instance, you could use Kubernetes to deploy a simple website on a single server. While it might work, it introduces unnecessary overhead in daily management and cognitive complexity. In this case, one must ask: *Is it really the right choice?*  
