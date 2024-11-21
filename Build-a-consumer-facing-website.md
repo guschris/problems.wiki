@@ -1,6 +1,4 @@
-# DRAFT
-
-# Creating a Consumer-Facing Website: Problems and Solutions  
+# DRAFT: Build a Consumer-Facing Website
 
 When building a consumer-facing website, it’s important to address key challenges before deciding on the technology. This ensures the chosen tools align with your website’s goals, audience, and scalability needs.
 
