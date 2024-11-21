@@ -8,7 +8,7 @@
 ## Deploying
 - Minimize "it works on my machine but not in production".  
 - [[Deploy website updates without downtime]].
-- Allow a select group of users to preview website changes without affecting all users.  
+- Allow a group of users to preview website changes without affecting all users.  
 
 ## Operating
 - Keep website response time acceptable during traffic peaks, e.g. a Black Friday sale.
