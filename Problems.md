@@ -11,7 +11,7 @@
 - Allow a select group of users to preview website changes without affecting all users.  
 
 ## Operating
-- [[Handle uneven website traffic]], e.g. during a Black Friday sale.
+- Keep website response time acceptable during traffic peaks, e.g. a Black Friday sale.
 - Manage and operate hundreds of applications efficiently.  
 - Know about production issues before users do
 - Diagnose production issues
