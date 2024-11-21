@@ -13,3 +13,5 @@
 ## Operating
 - [[Handle uneven website traffic]], e.g. during a Black Friday sale.
 - Manage and operate hundreds of applications efficiently.  
+- Know about production issues before users do
+- Diagnose production issues
