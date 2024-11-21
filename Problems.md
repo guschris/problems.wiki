@@ -6,7 +6,7 @@
 - Build a business-internal application, e.g. administration tools.
 
 ## Deploying
-- Resolve "it works on my machine" issues in production.  
+- Resolve "it works on my machine but not in production".  
 - [[Deploy website updates without downtime]].
 - Allow a select group of users to preview website changes without affecting all users.  
 
