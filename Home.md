@@ -15,7 +15,7 @@ It is also very common for solutions to be inappropriate because most solutions 
 ## Building
 - [[Build a consumer-facing website]] (B2C).
 - [[Build a business-facing website]] (B2B).
-- Build a business-internal application, e.g. administration tools.
+- [[Build a business-internal application]], e.g. administration tools.
 
 ## Deploying
 - Minimize "it works on my machine but not in production".  
