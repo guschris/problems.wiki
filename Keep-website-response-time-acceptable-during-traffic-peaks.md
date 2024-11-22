@@ -1,4 +1,4 @@
-## Problem
+## DRAFT - Problem
 
 During periods of high traffic, websites can experience performance issues that result in slow response times. This can be detrimental to user experience, conversion rates, and SEO rankings. The main factors that affect website response time during traffic peaks are:
 
@@ -12,8 +12,10 @@ When a website receives more traffic than its server can handle, it leads to res
 
 **Tech Options:**
 1. **[Amazon Web Services (AWS) Elastic Load Balancing (ELB)](https://aws.amazon.com/elasticloadbalancing/):** Balances incoming traffic across multiple servers to prevent overload on any single instance.
-2. **[Google Cloud Autoscaler](https://cloud.google.com/compute/docs/autoscaler):** Automatically adjusts the number of active virtual machine instances to meet traffic demands.
-3. **[Kubernetes (with Horizontal Pod Autoscaling)](https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/):** A container orchestration platform that can dynamically scale the number of application instances based on the load.
+2. **[Google Cloud Load Balancing](https://cloud.google.com/load-balancing):** A fully-distributed, software-defined solution that automatically scales and distributes incoming traffic across virtual machine instances or containers.
+3. **[Cloudflare Workers](https://developers.cloudflare.com/workers/):** A serverless edge computing platform that allows you to run code closer to users, reducing latency and improving performance by distributing traffic management and computation across Cloudflare's global network.
+4. **[Google Cloud Autoscaler](https://cloud.google.com/compute/docs/autoscaler):** Automatically adjusts the number of active virtual machine instances to meet traffic demands.
+5. **[Kubernetes (with Horizontal Pod Autoscaling)](https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/):** A container orchestration platform that can dynamically scale the number of application instances based on the load.
 
 ### 2. Database Bottlenecks
 Databases often become the bottleneck during traffic spikes. When multiple users make requests to retrieve data or perform actions (e.g., login, purchase), the database can become overwhelmed, leading to slower response times or failures.
@@ -26,7 +28,8 @@ Databases often become the bottleneck during traffic spikes. When multiple users
 **Tech Options:**
 1. **[Google Cloud Spanner](https://cloud.google.com/spanner):** A fully managed, scalable, globally distributed database service with strong consistency, ideal for high-performance applications that need to scale during traffic peaks.
 2. **[Amazon RDS (Relational Database Service)](https://aws.amazon.com/rds/):** Provides managed database solutions with read replicas and automatic backups, improving scalability.
-3. **[Redis (for caching)](https://redis.io/):** A fast, in-memory data store that can be used to cache frequent database queries and reduce load on the primary database.
+3. **[Redis (for caching)](https://redis.io/):** or **[Memcached](https://memcached.org/)** Fast, in-memory data store that can be used to cache frequent database queries and reduce load on the primary database. The problem then is how to expire data from the cache!
+4. **[Percona Toolkit](https://www.percona.com/software/percona-toolkit):** A collection of advanced open-source tools for MySQL, MongoDB, and PostgreSQL that provide query optimization, database management, and performance tuning.
 
 
 ### 3. Network Latency and Congestion
