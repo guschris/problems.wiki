@@ -56,8 +56,8 @@ Establish uniform development practices.
 
 | Technology |  Pros | Cons |
 |--------------------|------|------|
-| [Docker](https://www.docker.com/) | - Widely adopted<br>- Large ecosystem<br>- Easy to learn | - Performance overhead<br>- Security concerns<br>- Complex for large deployments |
-| [podman](https://podman.io/) | - Daemonless architecture<br>- Enhanced security<br>- Rootless containers | - Smaller community<br>- Less tooling support<br>- Limited Windows support |
+| [Docker](https://www.docker.com/) | - Widely adopted<br>- Large ecosystem<br>- Easy to learn | - Performance overhead<br>- Security concerns<br>- Docker Desktop requires payment |
+| [podman](https://podman.io/) | - Free and open source<br>- Daemonless architecture<br>- Enhanced security<br>- Rootless containers | - Smaller community<br>- Less tooling support<br>- Limited Windows support |
 
 ### Infrastructure as Code Tools
 
@@ -71,7 +71,6 @@ Establish uniform development practices.
 
 | Technology |  Pros | Cons |
 |--------------------|------|------|
-| 
 | [GitHub Actions](https://github.com/features/actions) | - Native GitHub integration<br>- Free for open source<br>- Easy to set up | - Limited to GitHub ecosystem<br>- Less flexible for complex workflows<br>- Performance limitations |
 | [GitLab CI/CD](https://about.gitlab.com/product/continuous-integration/) | - Comprehensive DevOps platform<br>- Built-in container registry<br>- Advanced pipelines | - Steeper learning curve<br>- Can be resource-intensive<br>- Complex configuration |
 | [Jenkins](https://www.jenkins.io/) | - Highly customizable<br>- Extensive plugin ecosystem<br>- Mature community | - Complex setup<br>- Requires significant maintenance<br>- Performance overhead |
