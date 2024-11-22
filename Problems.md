@@ -2,7 +2,7 @@
 
 ## Building
 - [[Build a consumer-facing website]] (B2C).
-- Build a business-facing website (B2B).
+- [[Build a business-facing website]] (B2B).
 - Build a business-internal application, e.g. administration tools.
 
 ## Deploying
