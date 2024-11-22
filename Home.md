@@ -9,3 +9,21 @@ Every solution has a "sweet spot." It is typically designed to address a specifi
 For instance, you could use Kubernetes to deploy a simple website on a single server. While it might work, it introduces unnecessary overhead in daily management and cognitive complexity. In this case, one must ask: *Is it really the right choice?*  
 
 It is also very common for solutions to be inappropriate because most solutions are designed to be general-purpose. While flexibility can be an advantage, it often means the solution isn't optimized for any specific scenario. As a result, adapting these solutions to your unique problem can lead to inefficiencies or unnecessary complexity.  
+
+# Problem Index  
+
+## Building
+- [[Build a consumer-facing website]] (B2C).
+- [[Build a business-facing website]] (B2B).
+- Build a business-internal application, e.g. administration tools.
+
+## Deploying
+- Minimize "it works on my machine but not in production".  
+- [[Deploy website updates without downtime]].
+- Allow a group of users to preview website changes without affecting all users.  
+
+## Operating
+- Keep website response time acceptable during traffic peaks, e.g. a Black Friday sale.
+- Manage and operate hundreds of applications efficiently.  
+- Know about production issues before users do
+- Diagnose production issues
