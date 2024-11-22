@@ -1,4 +1,4 @@
-## DRAFT - Problem
+## Problem
 
 During periods of high traffic, websites can experience performance issues that result in slow response times. This can be detrimental to user experience, conversion rates, and SEO rankings. The main factors that affect website response time during traffic peaks are:
 
