@@ -79,7 +79,7 @@ Errors during deployment can result in broken functionality or downtime, impacti
 - **Auto-Scaling**: [Kubernetes](https://kubernetes.io/) (Free, Open Source)  
 - **Resource Optimization**: [Datadog](https://www.datadoghq.com/) 
 - **Synthetic Testing**: [Amazon CloudWatch](https://aws.amazon.com/cloudwatch/)
-- **Logging**: [Syslog](https://www.rsyslog.com/) (Free, Open Source), [Elastic Stack (ELK)](https://www.elastic.co/elastic-stack) (Free, Open Source)
+- **Logging**: [rsyslog](https://www.rsyslog.com/) (Free, Open Source), [Elastic Stack (ELK)](https://www.elastic.co/elastic-stack) (Free, Open Source)
 
 ### Deployment Failures  
 - **Blue-Green Deployments**: [GitLab CI/CD](https://about.gitlab.com/stages-devops-lifecycle/continuous-integration/) (Free tier available, Paid options for advanced features)  
