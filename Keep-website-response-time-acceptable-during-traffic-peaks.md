@@ -27,7 +27,7 @@ Databases often become the bottleneck during traffic spikes. When multiple users
 
 **Tech Options:**
 1. **[Google Cloud Spanner](https://cloud.google.com/spanner):** A fully managed, scalable, globally distributed database service with strong consistency, ideal for high-performance applications that need to scale during traffic peaks.
-2. **[Amazon RDS (Relational Database Service)](https://aws.amazon.com/rds/):** Provides managed database solutions with read replicas and automatic backups, improving scalability.
+2. **[Amazon RDS](https://aws.amazon.com/rds/)** or **[Google Cloud SQL](https://cloud.google.com/sql?hl=en):** Provides managed database solutions with read replicas and automatic backups, improving scalability.
 3. **[Redis](https://redis.io/)** or **[Memcached](https://memcached.org/):** Fast, in-memory data stores that can be used to cache frequent database queries and reduce load on the primary database. The problem then is how to expire data from the cache!
 4. **[Percona Toolkit](https://www.percona.com/software/percona-toolkit):** A collection of advanced open-source tools for MySQL, MongoDB, and PostgreSQL that provide query optimization, database management, and performance tuning.
 
