@@ -86,7 +86,7 @@ Errors during deployment can result in broken functionality or downtime, impacti
   An open-source data collector for unified logging that helps to collect and process logs for easier analysis.  
 - [Amazon CloudWatch](https://aws.amazon.com/cloudwatch/) (Paid)  
   A monitoring and observability service from AWS that provides data and actionable insights for AWS cloud resources and applications.  
-- [Syslog](https://www.rsyslog.com/) (Free, Open Source)  
+- [rsyslog](https://www.rsyslog.com/) (Free, Open Source)  
   An open-source software used to collect and store log messages from various system and application components.  
 - [Sentry](https://sentry.io/) (Free tier available, Paid options for advanced features)  
   An error tracking tool that helps developers monitor and fix crashes in real-time across web and mobile applications.
