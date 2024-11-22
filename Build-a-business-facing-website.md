@@ -20,6 +20,8 @@ B2C websites focus on attracting individual consumers with engaging, user-friend
 
 While both B2B and B2C websites require intuitive navigation and reliability, their distinct audiences demand tailored approaches to content and functionality.
 
-### Solutions
+---
+
+## Solutions
 
 In terms of handling static and dynamic content, the problems are broadly the same as [[building a consumer-facing website|build a consumer-facing website]], but B2B tends to be lower traffic, so it less about web-scale issues, smaller, less scalable technology choices are more appropriate.
