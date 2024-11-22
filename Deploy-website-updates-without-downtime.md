@@ -43,9 +43,4 @@ Deploying changes to a website without causing any downtime is crucial for busin
    Load balancers like NGINX or HAProxy can route traffic intelligently between servers running different application versions, enabling smooth transitions during deployments.
 
 4. **[Kamal](https://kamal-deploy.org/)**
-  If Kubernetes is too much, 37Signals releases a deployment tool as part of their "Cloud exit", which works directly on servers.
----
-
-## Conclusion
-
-Zero downtime deployments are achievable with careful planning and the right tools. Strategies like blue-green and canary deployments, supported by technologies such as Kubernetes, AWS Elastic Beanstalk, and load balancers, can ensure seamless updates while maintaining high availability. By addressing challenges like database changes, session handling, and traffic routing, organizations can deliver updates reliably without disrupting user experience.
+  If Kubernetes is too much, 37Signals releases a deployment tool as part of their "Cloud exit", which works directly on servers using SSH and Docker.
