@@ -61,7 +61,7 @@ Two primary solutions for internal applications are **web-based solutions** (int
 
 ## Technology Choices
 
-An **internal website** is accessed through a browser, often hosted on the company's intranet or securely in the cloud. A **Progressive Web Application (PWA)** is a hybrid option that builds on web technologies but offers features like offline use, push notifications, and installation on devices.
+An **internal website** is accessed through a browser, often hosted on the company's intranet or securely in the cloud. A [Progressive Web Application (PWA)](https://web.dev/explore/progressive-web-apps) is a hybrid option that builds on web technologies but offers features like push notifications, installation on devices, and offline use.
 
 #### **Pros**:
 - **Cross-Platform Access**:
@@ -80,6 +80,9 @@ An **internal website** is accessed through a browser, often hosted on the compa
   - Complex, resource-intensive tasks may not perform as efficiently as in native desktop apps.
 - **Security Challenges**:
   - If hosted in the cloud or exposed to external networks, ensuring airtight security requires constant vigilance.
+- **Apple**:
+  - Apple have made it hard to adopt PWAs on iOS, it is possible but not easy.
+
 
 #### **Use Case Example**:
 An internal website for server monitoring that offers real-time dashboards, configuration management, and basic offline capabilities (via a PWA) would enable admins to work from any device.
