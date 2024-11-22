@@ -91,7 +91,7 @@ An internal website for server monitoring that offers real-time dashboards, conf
 
 ### 2. Desktop Applications (via Electron)
 
-Desktop applications built with **Electron** use web technologies like HTML, CSS, and JavaScript to deliver cross-platform apps for Windows, macOS, and Linux. 
+Desktop applications built with [Electron](https://www.electronjs.org/) use web technologies like HTML, CSS, and JavaScript to deliver cross-platform apps for Windows, macOS, and Linux. 
 
 #### **Pros**:
 - **Cross-Platform Support**:
@@ -116,7 +116,7 @@ A cross-platform admin tool for managing user accounts, automating workflows, an
 
 ### 3. Native Desktop Applications
 
-Native desktop apps are developed using platform-specific tools and languages, such as C# for Windows (using .NET), Swift for macOS, or Qt for cross-platform solutions. These apps are tailored for a specific operating system and offer optimal performance.
+Native desktop apps are developed using platform-specific tools and languages, such as [.NET MAUI or WinUI](https://dotnet.microsoft.com/en-us/apps/desktop), [Swift](https://developer.apple.com/swift/) for macOS, or [Qt](https://www.qt.io/product/framework) for cross-platform solutions. These apps are tailored for a specific operating system and offer optimal performance.
 
 #### **Pros**:
 - **Maximum Performance**:
