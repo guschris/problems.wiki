@@ -42,7 +42,7 @@ Deploying changes to a website without causing any downtime is crucial for busin
 3. **[NGINX](https://www.nginx.com/) or [HAProxy](http://www.haproxy.org/)**  
    Load balancers like NGINX or HAProxy can route traffic intelligently between servers running different application versions, enabling smooth transitions during deployments.
 
-4. **[Kamal](https://dev.37signals.com/kamal-2/)**
+4. **[Kamal](https://kamal-deploy.org/)**
   If Kubernetes is too much, 37Signals releases a deployment tool as part of their "Cloud exit", which works directly on servers.
 ---
 
