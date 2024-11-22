@@ -58,27 +58,27 @@ Errors during deployment can result in broken functionality or downtime, impacti
 ## 3. Technology Options
 
 ### Performance Degradation  
-- **Monitoring and Metrics**: [Prometheus + Grafana](https://prometheus.io/ + https://grafana.com/) (Free, Open Source)  
+- **Monitoring and Metrics**: [Prometheus](https://prometheus.io/) + [Grafana](https://grafana.com/) (Free, Open Source)  
 - **Load Testing**: [Apache JMeter](https://jmeter.apache.org/) (Free, Open Source)  
-- **Synthetic Testing**: [Pingdom](https://www.pingdom.com/) (Paid)  
+- **Synthetic Testing**: [Pingdom](https://www.pingdom.com/) 
 - **Logging**: [Elastic Stack (ELK)](https://www.elastic.co/elastic-stack) (Free, Open Source), [Fluentd](https://www.fluentd.org/) (Free, Open Source)
 
 ### Database Failures  
 - **Database Replication**: [Percona Monitoring and Management](https://www.percona.com/software/database-tools/percona-monitoring-and-management) (Free, Open Source)  
 - **Query Optimization**: [pgBadger](https://github.com/darold/pgbadger) (Free, Open Source)  
-- **Synthetic Testing**: [Datadog](https://www.datadoghq.com/) (Paid)  
-- **Logging**: [Elastic Stack (ELK)](https://www.elastic.co/elastic-stack) (Free, Open Source), [New Relic](https://newrelic.com/) (Paid)
+- **Synthetic Testing**: [Datadog](https://www.datadoghq.com/)
+- **Logging**: [Elastic Stack (ELK)](https://www.elastic.co/elastic-stack) (Free, Open Source), [New Relic](https://newrelic.com/)
 
 ### Integration Failures  
-- **API Monitoring**: [New Relic](https://newrelic.com/) (Paid)  
+- **API Monitoring**: [New Relic](https://newrelic.com/) 
 - **Retry Logic**: Custom implementation with [CircuitBreaker libraries](https://martinfowler.com/bliki/CircuitBreaker.html) (Depends on the library, often Free and Open Source)  
-- **Synthetic Testing**: [Postman](https://www.postman.com/) (Free tier available, Paid options for advanced features)  
-- **Logging**: [Honeycomb.io](https://www.honeycomb.io/) (Paid), [Elastic Stack (ELK)](https://www.elastic.co/elastic-stack) (Free, Open Source), [Sentry](https://sentry.io/) (Free tier available, Paid options for advanced features)
+- **Synthetic Testing**: [Postman](https://www.postman.com/) 
+- **Logging**: [Honeycomb.io](https://www.honeycomb.io/), [Elastic Stack (ELK)](https://www.elastic.co/elastic-stack) (Free, Open Source), [Sentry](https://sentry.io/)
 
 ### System Resource Failures  
 - **Auto-Scaling**: [Kubernetes](https://kubernetes.io/) (Free, Open Source)  
-- **Resource Optimization**: [Datadog](https://www.datadoghq.com/) (Paid)  
-- **Synthetic Testing**: [Amazon CloudWatch](https://aws.amazon.com/cloudwatch/) (Paid)  
+- **Resource Optimization**: [Datadog](https://www.datadoghq.com/) 
+- **Synthetic Testing**: [Amazon CloudWatch](https://aws.amazon.com/cloudwatch/)
 - **Logging**: [Syslog](https://www.rsyslog.com/) (Free, Open Source), [Elastic Stack (ELK)](https://www.elastic.co/elastic-stack) (Free, Open Source)
 
 ### Deployment Failures  
