@@ -57,32 +57,59 @@ Errors during deployment can result in broken functionality or downtime, impacti
 
 ## 3. Technology Options
 
-### Performance Degradation  
-- **Monitoring and Metrics**: [Prometheus](https://prometheus.io/) + [Grafana](https://grafana.com/) (Free, Open Source)  
-- **Load Testing**: [Apache JMeter](https://jmeter.apache.org/) (Free, Open Source)  
-- **Synthetic Testing**: [Pingdom](https://www.pingdom.com/) 
-- **Logging**: [Elastic Stack (ELK)](https://www.elastic.co/elastic-stack) (Free, Open Source), [Fluentd](https://www.fluentd.org/) (Free, Open Source)
+### Monitoring and Metrics  
+- [Prometheus](https://prometheus.io/) + [Grafana](https://grafana.com/) (Free, Open Source)  
+- [Datadog](https://www.datadoghq.com/)
+- [New Relic](https://newrelic.com/)
 
-### Database Failures  
-- **Database Replication**: [Percona Monitoring and Management](https://www.percona.com/software/database-tools/percona-monitoring-and-management) (Free, Open Source)  
-- **Query Optimization**: [pgBadger](https://github.com/darold/pgbadger) (Free, Open Source)  
-- **Synthetic Testing**: [Datadog](https://www.datadoghq.com/)
-- **Logging**: [Elastic Stack (ELK)](https://www.elastic.co/elastic-stack) (Free, Open Source), [New Relic](https://newrelic.com/)
+### Load Testing  
+- [Apache JMeter](https://jmeter.apache.org/) (Free, Open Source)  
+- [Gatling](https://gatling.io/) (Free, Open Source)  
+- [LoadRunner](https://www.microfocus.com/en-us/products/loadrunner-professional/overview)
 
-### Integration Failures  
-- **API Monitoring**: [New Relic](https://newrelic.com/) 
-- **Retry Logic**: Custom implementation with [CircuitBreaker libraries](https://martinfowler.com/bliki/CircuitBreaker.html) (Depends on the library, often Free and Open Source)  
-- **Synthetic Testing**: [Postman](https://www.postman.com/) 
-- **Logging**: [Honeycomb.io](https://www.honeycomb.io/), [Elastic Stack (ELK)](https://www.elastic.co/elastic-stack) (Free, Open Source), [Sentry](https://sentry.io/)
+### Synthetic Testing  
+- [Pingdom](https://www.pingdom.com/)
+- [Postman](https://www.postman.com/) (Free tier available, Paid options for advanced features)  
+- [BlazeMeter](https://www.blazemeter.com/) 
 
-### System Resource Failures  
-- **Auto-Scaling**: [Kubernetes](https://kubernetes.io/) (Free, Open Source)  
-- **Resource Optimization**: [Datadog](https://www.datadoghq.com/) 
-- **Synthetic Testing**: [Amazon CloudWatch](https://aws.amazon.com/cloudwatch/)
-- **Logging**: [rsyslog](https://www.rsyslog.com/) (Free, Open Source), [Elastic Stack (ELK)](https://www.elastic.co/elastic-stack) (Free, Open Source)
+### Logging  
+- [Elastic Stack (ELK)](https://www.elastic.co/elastic-stack) (Free, Open Source)  
+- [Fluentd](https://www.fluentd.org/) (Free, Open Source)  
+- [Amazon CloudWatch](https://aws.amazon.com/cloudwatch/)
+- [Syslog](https://www.rsyslog.com/) (Free, Open Source)  
+- [Sentry](https://sentry.io/) (Free tier available, Paid options for advanced features)  
 
-### Deployment Failures  
-- **Blue-Green Deployments**: [GitLab CI/CD](https://about.gitlab.com/stages-devops-lifecycle/continuous-integration/) (Free tier available, Paid options for advanced features)  
-- **CI/CD Pipelines**: [Jenkins](https://www.jenkins.io/) (Free, Open Source), [CircleCI](https://circleci.com/) (Free tier available, Paid options for advanced features)  
-- **Synthetic Testing**: Custom automated scripts integrated with CI/CD tools (Depends on the tools used)  
-- **Logging**: [Elastic Stack (ELK)](https://www.elastic.co/elastic-stack) (Free, Open Source), [Sentry](https://sentry.io/) (Free tier available, Paid options for advanced features)
+### Database Replication  
+- [Percona Monitoring and Management](https://www.percona.com/software/database-tools/percona-monitoring-and-management) (Free, Open Source)  
+- [Amazon RDS](https://aws.amazon.com/rds/) (Paid)  
+
+### Query Optimization  
+- [pgBadger](https://github.com/darold/pgbadger) (Free, Open Source)  
+- [Datadog](https://www.datadoghq.com/)
+- [New Relic](https://newrelic.com/)
+
+### API Monitoring  
+- [New Relic](https://newrelic.com/) 
+- [Datadog](https://www.datadoghq.com/)
+- [Postman](https://www.postman.com/) (Free tier available, Paid options for advanced features)
+
+### Retry Logic  
+- Custom implementation with [CircuitBreaker libraries](https://martinfowler.com/bliki/CircuitBreaker.html) (Depends on the library, often Free and Open Source)  
+- [Resilience4j](https://resilience4j.readme.io/) (Free, Open Source)  
+- [Hystrix](https://github.com/Netflix/Hystrix) (Free, Open Source)  
+
+### Auto-Scaling  
+- [Kubernetes](https://kubernetes.io/) (Free, Open Source)  
+- [Amazon Elastic Beanstalk](https://aws.amazon.com/elasticbeanstalk/)
+- [Google Cloud Autoscaler](https://cloud.google.com/compute/docs/autoscaler)
+
+### Resource Optimization  
+- [Kubernetes](https://kubernetes.io/) (Free, Open Source)  
+- [Datadog](https://www.datadoghq.com/) 
+- [New Relic](https://newrelic.com/) 
+- [Amazon CloudWatch](https://aws.amazon.com/cloudwatch/)
+
+### Blue-Green Deployments  
+- [GitLab CI/CD](https://about.gitlab.com/stages-devops-lifecycle/continuous-integration/) (Free tier available, Paid options for advanced features)  
+- [AWS Elastic Beanstalk](https://aws.amazon.com/elasticbeanstalk/)
+- [Kubernetes](https://kubernetes.io/) (Free, Open Source)
