@@ -38,8 +38,12 @@ Increased traffic can lead to network congestion, causing delays in data transfe
 **Solutions:**
 - **Content Delivery Network (CDN):** Use a CDN to cache static content (images, scripts, stylesheets) on edge servers located closer to end users, reducing the time it takes to serve content and minimizing network congestion.
 - **HTTP/2 & HTTP/3:** Implement HTTP/2 or HTTP/3 protocols to improve request/response efficiency, reduce latency, and enable multiplexing (sending multiple requests over a single connection), reducing the overhead caused by many HTTP requests.
+- **Response Compression:** Enable response compression (e.g., GZIP, Brotli) to reduce the size of data transferred between the server and the client, improving load times and reducing bandwidth consumption.
 
 **Tech Options:**
 1. **[Cloudflare CDN](https://www.cloudflare.com/cdn/):** A widely used CDN that caches content at locations around the world, improving delivery speeds and reducing server load.
 2. **[Akamai](https://www.akamai.com/):** A premium CDN solution that provides advanced network optimization and traffic management to handle peak load conditions.
 3. **[Fastly](https://www.fastly.com/):** A real-time CDN and edge cloud platform that provides caching, load balancing, and routing optimizations to improve response times during traffic peaks.
+4. **[Brotli Compression](https://opensource.google.com/projects/brotli):** A newer, highly efficient compression algorithm supported by modern browsers for reducing the size of transmitted content.
+5. **[GZIP Compression](https://www.gnu.org/software/gzip/):** A widely-used compression method that reduces the size of HTTP responses to decrease load time.
+
