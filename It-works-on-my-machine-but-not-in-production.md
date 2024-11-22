@@ -71,6 +71,7 @@ Establish uniform development practices.
 
 | Technology |  Pros | Cons |
 |--------------------|------|------|
+| [DevContainers](containers.dev) | - Standardized development environments<br>- VS Code integration<br>- Language and tool-specific configurations | - Primarily VS Code focused<br>- Requires Docker or similar<br>- Learning curve for configuration |
 | [GitHub Actions](https://github.com/features/actions) | - Native GitHub integration<br>- Free for open source<br>- Easy to set up | - Limited to GitHub ecosystem<br>- Less flexible for complex workflows<br>- Performance limitations |
 | [GitLab CI/CD](https://about.gitlab.com/product/continuous-integration/) | - Comprehensive DevOps platform<br>- Built-in container registry<br>- Advanced pipelines | - Steeper learning curve<br>- Can be resource-intensive<br>- Complex configuration |
 | [Jenkins](https://www.jenkins.io/) | - Highly customizable<br>- Extensive plugin ecosystem<br>- Mature community | - Complex setup<br>- Requires significant maintenance<br>- Performance overhead |
