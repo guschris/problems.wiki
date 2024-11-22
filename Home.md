@@ -23,7 +23,7 @@ It is also very common for solutions to be inappropriate because most solutions 
 - [[Allow some users to preview website changes without affecting all users]].
 
 ## Operating
-- Keep website response time acceptable during traffic peaks, e.g. a Black Friday sale.
+- [[Keep website response time acceptable during traffic peaks]], e.g. a Black Friday sale.
 - Manage and operate hundreds of applications efficiently.  
 - Know about production issues before users do
 - Diagnose production issues
