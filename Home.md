@@ -18,7 +18,7 @@ It is also very common for solutions to be inappropriate because most solutions 
 - [[Build a business-internal application]], e.g. administration tools.
 
 ## Deploying
-- Minimize "it works on my machine but not in production".  
+- [[It works on my machine but not in production]].  
 - [[Deploy website updates without downtime]].
 - Allow a group of users to preview website changes without affecting all users.  
 
