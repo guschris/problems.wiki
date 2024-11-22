@@ -26,4 +26,4 @@ It is also very common for solutions to be inappropriate because most solutions 
 - [[Keep website response time acceptable during traffic peaks]], e.g. a Black Friday sale.
 - [[Manage and operate hundreds of applications efficiently]].  
 - [[Know about production issues before users do]]
-- Diagnose production issues
+- [[Diagnose production issues with a website]]
