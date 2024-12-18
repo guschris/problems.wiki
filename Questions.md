@@ -6,7 +6,7 @@ When investigating a problem keep coming back to the question "*how does this pr
 
 Information is often locked inside people, getting it out of them requires some effort.  [Clean Language](https://en.wikipedia.org/wiki/Clean_language) helps with getting the information out of people.
 
-### Locating in space questions
+### Locating questions
 
 - "And where is ...?"
 - "And whereabouts is ...?"
@@ -21,7 +21,7 @@ Information is often locked inside people, getting it out of them requires some 
 - "And what happens next?"
 - "And then what happens?"
 
-### Moving time back questions 
+### Moving back questions 
 
 - "And what happens just before ...?"
 - "And where did ... come from?"
