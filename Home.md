@@ -10,6 +10,11 @@ For instance, you could use Kubernetes to deploy a simple website on a single se
 
 It is also very common for solutions to be inappropriate because most solutions are designed to be general-purpose. While flexibility can be an advantage, it often means the solution isn't optimized for any specific scenario. As a result, adapting these solutions to your unique problem can lead to inefficiencies or unnecessary complexity.  
 
+# Problem understanding
+
+- [[A3 technique]]
+- [[Questions]]
+
 # Problem Index  
 
 ## Building
