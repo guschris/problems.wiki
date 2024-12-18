@@ -1,6 +1,6 @@
 # Guiding Questions
 
-When investigating a problem, talking to people involved in a process, keep coming back to the question "*how does this problem affect customers?*"
+When investigating a problem keep coming back to the question "*how does this problem affect customers?*"
 
 # Clean Language
 
