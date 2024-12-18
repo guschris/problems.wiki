@@ -1,8 +1,8 @@
-# Guiding Questions
+## Guiding Questions
 
 When investigating a problem keep coming back to the question "*how does this problem affect customers?*"
 
-# Clean Language
+## Clean Language
 
 Information is often locked inside people, getting it out of them requires some effort.  [Clean Language](https://en.wikipedia.org/wiki/Clean_language) helps with getting the information out of people.
 
